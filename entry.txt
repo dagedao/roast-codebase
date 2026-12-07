@@ -1,0 +1,1 @@
+The utils.js file is 4,000 lines of 'temporary' helpers, and fixLater() — untouched since 2019 — is the only function in this repo with job security.
